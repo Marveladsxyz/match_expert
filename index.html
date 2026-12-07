@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="theme-color" content="#050a0d">
+<title>Aditya Premium Prediction</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+body{
+ min-height:100vh;
+ width:100%;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ padding:12px;
+ font-family:'Poppins',sans-serif;
+ background:
+ radial-gradient(circle at top,#10372e 0%,transparent 40%),
+ linear-gradient(145deg,#030609,#07131a,#020609);
+ color:white;
+}
+
+.container{
+ width:100%;
+ max-width:330px;
+ padding:19px 16px;
+ border-radius:23px;
+ background:linear-gradient(145deg,#10241f,#071019 65%);
+ border:1px solid rgba(0,255,180,.22);
+ box-shadow:0 12px 40px rgba(0,0,0,.6),
+ 0 0 22px rgba(0,255,170,.09);
+ position:relative;
+ overflow:hidden;
+}
+
+.container:before{
+ content:"";
+ position:absolute;
+ top:0;
+ left:20%;
+ width:60%;
+ height:2px;
+ background:linear-gradient(90deg,transparent,#00ffc3,transparent);
+}
+
+.live{
+ width:max-content;
+ margin:0 auto 16px;
+ padding:6px 12px;
+ font-size:9px;
+ letter-spacing:1px;
+ font-weight:700;
+ color:#39ffc1;
+ border:1px solid #1a765b;
+ background:#073127;
+ border-radius:30px;
+}
+
+.logo-wrap{
+ display:flex;
+ justify-content:center;
+ margin-bottom:12px;
+}
+
+.logo{
+ width:83px;
+ height:83px;
+ padding:4px;
+ border-radius:50%;
+ border:2px solid #00ffc3;
+ box-shadow:0 0 15px #00ffc377;
+}
+
+.logo img{
+ width:100%;
+ height:100%;
+ object-fit:cover;
+ border-radius:50%;
+}
+
+.title{
+ text-align:center;
+ font-size:21px;
+ font-weight:800;
+ line-height:1.25;
+ letter-spacing:.4px;
+ background:linear-gradient(90deg,#fff,#00ffc3,#e5fff7);
+ -webkit-background-clip:text;
+ -webkit-text-fill-color:transparent;
+}
+
+.subtitle{
+ text-align:center;
+ color:#9aafa9;
+ font-size:9px;
+ letter-spacing:1.4px;
+ margin-top:5px;
+}
+
+.badge{
+ width:max-content;
+ margin:13px auto;
+ padding:6px 12px;
+ font-size:9px;
+ font-weight:700;
+ color:#ffd77c;
+ border:1px solid #94732f;
+ border-radius:30px;
+ background:linear-gradient(90deg,#302313,#483619);
+}
+
+.stats{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:8px;
+}
+
+.stat{
+ text-align:center;
+ padding:10px 5px;
+ background:rgba(255,255,255,.04);
+ border:1px solid rgba(255,255,255,.07);
+ border-radius:12px;
+}
+
+.stat h2{
+ font-size:15px;
+ color:#20ffc0;
+}
+
+.stat p{
+ font-size:9px;
+ color:#aab7c1;
+}
+
+.card{
+ display:flex;
+ align-items:center;
+ gap:10px;
+ margin-top:9px;
+ padding:10px;
+ background:rgba(255,255,255,.035);
+ border:1px solid rgba(0,255,180,.12);
+ border-radius:12px;
+}
+
+.icon{
+ width:32px;
+ height:32px;
+ flex-shrink:0;
+ display:grid;
+ place-items:center;
+ border-radius:9px;
+ background:rgba(0,255,180,.10);
+ font-size:16px;
+}
+
+.card h3{
+ font-size:10px;
+ font-weight:700;
+}
+
+.card p{
+ font-size:8px;
+ color:#a6b5c0;
+ margin-top:2px;
+ line-height:1.5;
+}
+
+.telegram-btn{
+ display:block;
+ width:100%;
+ margin-top:16px;
+ padding:12px 8px;
+ border-radius:11px;
+ text-align:center;
+ text-decoration:none;
+ color:#00251a;
+ background:linear-gradient(90deg,#00e99b,#00ffd0);
+ font-size:12px;
+ font-weight:800;
+ letter-spacing:.4px;
+ box-shadow:0 0 17px rgba(0,255,180,.22);
+ transition:.2s;
+}
+
+.telegram-btn:active{
+ transform:scale(.97);
+}
+
+.footer{
+ text-align:center;
+ font-size:8px;
+ line-height:1.7;
+ color:#81958f;
+ margin-top:11px;
+}
+
+@media(max-width:350px){
+ body{padding:8px;}
+ .container{padding:16px 12px;}
+ .title{font-size:19px;}
+ .logo{width:74px;height:74px;}
+ .card h3{font-size:9px;}
+}
+
+@media(min-width:600px){
+ .container{max-width:330px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+ <div class="live">● PREMIUM CRICKET COMMUNITY</div>
+
+ <div class="logo-wrap">
+  <div class="logo">
+   <img src="BB.jpg" alt="Aditya Logo">
+  </div>
+ </div>
+
+ <h1 class="title">
+  MATCH EXPERT
+ </h1>
+
+ <p class="subtitle">CRICKET • ANALYSIS • UPDATES</p>
+
+ <div class="badge">✦ PREMIUM COMMUNITY ✦</div>
+
+ <div class="stats">
+  <div class="stat">
+   <h2>DAILY</h2>
+   <p>Match Updates</p>
+  </div>
+  <div class="stat">
+   <h2>FREE</h2>
+   <p>Community Access</p>
+  </div>
+ </div>
+
+ <div class="card">
+  <div class="icon">🏏</div>
+  <div>
+   <h3>Match Analysis</h3>
+   <p>Team form & match conditions.</p>
+  </div>
+ </div>
+
+ <div class="card">
+  <div class="icon">📊</div>
+  <div>
+   <h3>Cricket Statistics</h3>
+   <p>Player records & performance data.</p>
+  </div>
+ </div>
+
+
+ <a href="https://t.me/+BoowAYVftEdhZmM1"
+ class="telegram-btn">
+  ✈ JOIN TELEGRAM NOW
+ </a>
+
+ <div class="footer">
+  🔒 FREE COMMUNITY ACCESS<br>
+  Informational cricket analysis only.
+ </div>
+
+</div>
+
+</body>
+</html>
